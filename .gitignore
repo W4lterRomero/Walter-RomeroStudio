@@ -1,0 +1,48 @@
+# Multimedia pesada / crudos locales (NO subir a GitHub)
+grabaciones/
+MaterialesParaVideosDeFondo/
+videos_finales/
+memes/*
+!memes/catalogo.json
+
+# Binarios, dependencias y cachés
+remotion/node_modules/
+remotion/.remotion/
+remotion/out/
+scripts/tools/
+**/__pycache__/
+*.pyc
+*.exe
+*.zip
+*.iso
+*.mov
+*.mkv
+*.avi
+*.wav
+*.flac
+*.m4a
+*.webm
+*.mp4
+
+# Excepto pequeños assets de branding / audio de referencia si se requieren
+!brand/*.mp3
+!brand/*.rnnn
+!brand/*.jpg
+!brand/*.png
+
+# Secretos y sesiones privadas
+.env
+.env.*
+*.session.json
+.session.json
+session.private.json
+*RECOVERY-CODES*
+*token*
+*.pem
+*.key
+
+# Temporales y salidas generadas
+graphify-out/
+*.log
+.DS_Store
+Thumbs.db

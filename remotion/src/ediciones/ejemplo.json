@@ -1,0 +1,26 @@
+{
+  "fuente": "grabaciones/demo.mp4",
+  "anchoFuente": 1920,
+  "altoFuente": 1080,
+  "fps": 30,
+  "cortes": [{"inicio": 0, "fin": 4}, {"inicio": 6, "fin": 10}],
+  "zooms": [{"t": 1, "dur": 3, "x": 0.3, "y": 0.3, "escala": 1.6}],
+  "palabras": [
+    {"w": "Hola,", "t": 0.2, "fin": 0.5},
+    {"w": "soy", "t": 0.55, "fin": 0.8},
+    {"w": "Walter", "t": 0.85, "fin": 1.2},
+    {"w": "y", "t": 1.3, "fin": 1.4},
+    {"w": "hoy", "t": 1.45, "fin": 1.7},
+    {"w": "vamos", "t": 1.75, "fin": 2.0},
+    {"w": "a", "t": 2.05, "fin": 2.1},
+    {"w": "editar", "t": 2.15, "fin": 2.6},
+    {"w": "con", "t": 2.65, "fin": 2.8},
+    {"w": "IA", "t": 2.85, "fin": 3.3}
+  ],
+  "capitulos": [{"t": 4.2, "titulo": "Paso 1: Instalar", "dur": 3}],
+  "memes": [],
+  "callouts": [{"t": 5, "dur": 2, "x": 0.1, "y": 0.2, "w": 0.3, "h": 0.2, "texto": "Aquí"}],
+  "intro": true,
+  "outro": true,
+  "encuadreShort": {"x": 0.5, "y": 0.5}
+}

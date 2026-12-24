@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "resolution": "1080x1080",
+  "fps": 30,
+  "source": "Viper.io EmoteLibrary + PolygonModelSkin",
+  "preview_sheet": "04_Vista_Previa/hoja_contacto_poses.png",
+  "items": [
+    {
+      "id": "neutral",
+      "slug": "00_Neutral",
+      "nombre": "Neutral",
+      "categoria": "bonus",
+      "duracion_s": null,
+      "etiquetas": ["base", "avatar", "estatico", "miniatura"],
+      "uso": "Avatar base en pantalla o miniatura limpia.",
+      "webm_alfa": null,
+      "mp4_verde": null,
+      "poses_png": {
+        "frente": "03_Poses_PNG_Transparente/00_Neutral_frente.png",
+        "tres_cuartos": "03_Poses_PNG_Transparente/00_Neutral_3_4.png",
+        "busto": "03_Poses_PNG_Transparente/00_Neutral_busto.png"
+      }
+    },
+    {
+      "id": "think",
+      "slug": "01_Pensar",
+      "nombre": "Pensar",
+      "categoria": "principal",
+      "duracion_s": 2.4,
+      "etiquetas": ["duda", "pregunta", "pausa", "dato", "reflexion"],
+      "uso": "Duda, pregunta, pausa antes de revelar un dato.",
+      "webm_alfa": "01_Clips_Transparentes_WebM/01_Pensar.webm",
+      "mp4_verde": "02_Clips_Fondo_Verde_MP4/01_Pensar_fondo_verde.mp4",
+      "poses_png": {
+        "frente": "03_Poses_PNG_Transparente/01_Pensar_frente.png",
+        "tres_cuartos": "03_Poses_PNG_Transparente/01_Pensar_3_4.png",
+        "busto": "03_Poses_PNG_Transparente/01_Pensar_busto.png"
+      }
+    },
+    {
+      "id": "point",
+      "slug": "02_Senalar",
+      "nombre": "Señalar",
+      "categoria": "principal",
+      "duracion_s": 1.6,
+      "etiquetas": ["dato", "cifra", "tarjeta", "presentar", "atencion"],
+      "uso": "Presentar una cifra, una tarjeta o un elemento del video.",
+      "webm_alfa": "01_Clips_Transparentes_WebM/02_Senalar.webm",
+      "mp4_verde": "02_Clips_Fondo_Verde_MP4/02_Senalar_fondo_verde.mp4",
+      "poses_png": {
+        "frente": "03_Poses_PNG_Transparente/02_Senalar_frente.png",
+        "tres_cuartos": "03_Poses_PNG_Transparente/02_Senalar_3_4.png",
+        "busto": "03_Poses_PNG_Transparente/02_Senalar_busto.png"
+      }
+    },
+    {
+      "id": "palma",
+      "slug": "03_No_puede_ser",
+      "nombre": "No puede ser",
+      "categoria": "principal",
+      "duracion_s": 2.4,
+      "etiquetas": ["sorpresa", "error", "fail", "facepalm", "reaccion"],
+      "uso": "Sorpresa, error inesperado o reacción (facepalm).",
+      "webm_alfa": "01_Clips_Transparentes_WebM/03_No_puede_ser.webm",
+      "mp4_verde": "02_Clips_Fondo_Verde_MP4/03_No_puede_ser_fondo_verde.mp4",
+      "poses_png": {
+        "frente": "03_Poses_PNG_Transparente/03_No_puede_ser_frente.png",
+        "tres_cuartos": "03_Poses_PNG_Transparente/03_No_puede_ser_3_4.png",
+        "busto": "03_Poses_PNG_Transparente/03_No_puede_ser_busto.png"
+      }
+    },
+    {
+      "id": "wave",
+      "slug": "04_Saludo",
+      "nombre": "Saludo",
+      "categoria": "bonus",
+      "duracion_s": 2.0,
+      "etiquetas": ["intro", "outro", "saludo", "despedida"],
+      "uso": "Intro, saludo inicial o despedida.",
+      "webm_alfa": "01_Clips_Transparentes_WebM/04_Saludo.webm",
+      "mp4_verde": "02_Clips_Fondo_Verde_MP4/04_Saludo_fondo_verde.mp4",
+      "poses_png": {
+        "frente": "03_Poses_PNG_Transparente/04_Saludo_frente.png",
+        "tres_cuartos": "03_Poses_PNG_Transparente/04_Saludo_3_4.png"
+      }
+    },
+    {
+      "id": "laugh",
+      "slug": "05_Reirse",
+      "nombre": "Reírse",
+      "categoria": "bonus",
+      "duracion_s": 1.6,
+      "etiquetas": ["risa", "humor", "blooper", "bug", "remate"],
+      "uso": "Remate cómico, bug gracioso o blooper.",
+      "webm_alfa": "01_Clips_Transparentes_WebM/05_Reirse.webm",
+      "mp4_verde": "02_Clips_Fondo_Verde_MP4/05_Reirse_fondo_verde.mp4",
+      "poses_png": {
+        "frente": "03_Poses_PNG_Transparente/05_Reirse_frente.png",
+        "tres_cuartos": "03_Poses_PNG_Transparente/05_Reirse_3_4.png"
+      }
+    },
+    {
+      "id": "actitud",
+      "slug": "06_Actitud_pro",
+      "nombre": "Actitud pro",
+      "categoria": "bonus",
+      "duracion_s": 2.6,
+      "etiquetas": ["pro", "flex", "seguridad", "dato", "impresionante"],
+      "uso": "Dato técnico impresionante, momento de seguridad.",
+      "webm_alfa": "01_Clips_Transparentes_WebM/06_Actitud_pro.webm",
+      "mp4_verde": "02_Clips_Fondo_Verde_MP4/06_Actitud_pro_fondo_verde.mp4",
+      "poses_png": {
+        "frente": "03_Poses_PNG_Transparente/06_Actitud_pro_frente.png",
+        "tres_cuartos": "03_Poses_PNG_Transparente/06_Actitud_pro_3_4.png",
+        "busto": "03_Poses_PNG_Transparente/06_Actitud_pro_busto.png"
+      }
+    },
+    {
+      "id": "flex",
+      "slug": "07_Musculo",
+      "nombre": "Músculo",
+      "categoria": "bonus",
+      "duracion_s": 1.8,
+      "etiquetas": ["logro", "rendimiento", "victoria", "potencia"],
+      "uso": "Logro, rendimiento extremo, victoria.",
+      "webm_alfa": "01_Clips_Transparentes_WebM/07_Musculo.webm",
+      "mp4_verde": "02_Clips_Fondo_Verde_MP4/07_Musculo_fondo_verde.mp4",
+      "poses_png": {
+        "frente": "03_Poses_PNG_Transparente/07_Musculo_frente.png",
+        "tres_cuartos": "03_Poses_PNG_Transparente/07_Musculo_3_4.png",
+        "busto": "03_Poses_PNG_Transparente/07_Musculo_busto.png"
+      }
+    },
+    {
+      "id": "cheer",
+      "slug": "08_Saltar_alegria",
+      "nombre": "Saltar de alegría",
+      "categoria": "bonus",
+      "duracion_s": 1.3,
+      "etiquetas": ["celebracion", "epico", "record", "exito"],
+      "uso": "Celebración, resultado épico, récord.",
+      "webm_alfa": "01_Clips_Transparentes_WebM/08_Saltar_alegria.webm",
+      "mp4_verde": "02_Clips_Fondo_Verde_MP4/08_Saltar_alegria_fondo_verde.mp4",
+      "poses_png": {
+        "frente": "03_Poses_PNG_Transparente/08_Saltar_alegria_frente.png",
+        "tres_cuartos": "03_Poses_PNG_Transparente/08_Saltar_alegria_3_4.png",
+        "busto": "03_Poses_PNG_Transparente/08_Saltar_alegria_busto.png"
+      }
+    }
+  ]
+}
