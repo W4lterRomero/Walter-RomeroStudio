@@ -228,8 +228,44 @@ loudnorm=I=-15:TP=-1.2:LRA=9
 | 07 | `07_Personaje_3D_Sin_Verse_Robot` | **`07_video_v2_memes.mp4`** (Video8.m4a + Broadcast Pro + 3 memes completos + miniaturas A/B; pendiente descripción en YT) |
 | 08 | `08_Recursos_Emotes_y_Poses` | 8 clips WebM alfa + 8 clips MP4 fondo verde + 25 poses PNG transparentes (copiados también en `walter-romero-studio/recursos/emotes_y_poses/`) |
 | 09 | `09_El_Salto_Visual_3D` | **`09_video.mp4`** (`5:27 min`, 564.3 MB, `New Recording 20.m4a` + 3K `.mov` shaders + carreras moto + ASS + `09_subtitulos.srt` + 3 miniaturas A/B/C reales) |
+| 10 | `10_Armas_Que_No_Deberian_Existir` | **`10_video.mp4`** (`5:02 min`, captura GPU en sandbox `Xvfb` + mapa `Complejo Balístico Horizon 800×800` + 6 tarjetas técnicas + `10_subtitulos.srt` + 2 miniaturas A/B + 3 TikToks verticales) |
+| 11 | `11_Moto_432kmh_Gravedad_y_Tron` | **`11_video.mp4`** (`4:30 min`, captura GPU en sandbox `Xvfb` + mapa `Costa Metrópolis 1200×1200` con 3 rotondas, viaductos `bent`, túnel `arch`, loop 40m, peralte 85° y rescate Lakitu 118 KB + `11_subtitulos.srt` + 2 miniaturas A/B + 3 TikToks verticales) |
 
 - **Siguientes pasos sugeridos:**
-  1. Cuando terminen de descargarse los videos nuevos, desplegar **agente de marketing + agente de programación** en paralelo para definir el tema del siguiente video.
+  1. Publicar Videos 10 y 11 usando los paquetes listos en `docs/PAQUETES_PUBLICACION_V10_V11.md`.
   2. Completar las 4 descripciones faltantes en YouTube Studio (`01`, `02`, `04`, `07`).
-  3. Sacar 2 Shorts/TikToks del Video 06 (`150 GB vs 200 bytes` y `1 solo draw call`) y enlazarlos como Video relacionado.
+  3. Para nuevos videos, desplegar **agente de marketing + agente de programación (Graphify First)** en paralelo.
+
+---
+
+## 11. Entorno Multiplataforma (Linux / Windows / macOS), Sandbox `Xvfb` y Graphify First
+
+Este repositorio está preparado para que cualquier colaborador o agente de IA pueda clonar el estudio en otra computadora y producir/grabar videos de **Viper.io** sin rutas hardcodeadas ni dependencias de una sola máquina.
+
+### Regla Obligatoria: Graphify First
+- Antes de responder preguntas de arquitectura, auditar código de `THREE-game` o `Walter-RomeroStudio`, o buscar archivos a mano con `grep`/`find`, consultar primero el grafo (`graphify query`, `graphify path`, `graphify explain`) cuando exista `graphify-out/graph.json`, citando siempre `source_location`.
+- Actualizar el grafo con `graphify update` después de commits relevantes (la carpeta `graphify-out/` se regenera localmente y no se versiona en Git).
+
+### Regla Estricta de Sandbox en Linux (NUNCA tomar el escritorio del usuario)
+- **PROHIBIDO** abrir navegadores de prueba, mover el cursor o grabar sobre el escritorio activo (`DISPLAY=:0.0`).
+- Todas las capturas automatizadas en Linux se ejecutan dentro de un display virtual aislado **`Xvfb`** (`1280×808x24`), recortando `1280×720` con `GRAB_OFFSET=0,88` (gameplay 100% sin barras) o `GRAB_OFFSET=0,0` (para demostrar que corre en Chrome), con aceleración GPU WebGL2 (`--use-gl=angle --use-angle=gl-egl --enable-webgl --ignore-gpu-blocklist`) y codificación FFmpeg VAAPI (`h264_vaapi`) o fallback automático `libx264`.
+- Ver detalles completos en `docs/GUIA_GRABACION_SANDBOX.md` y `docs/GUIA_OTRAS_COMPUTADORAS.md`.
+
+### Variables de Entorno Portables (`.env.example`)
+- `VIPER_REPO` (default `$HOME/ViperIO/THREE-game`)
+- `VIPER_WEB_URL` (default `http://127.0.0.1:4178`) y `VIPER_API_URL` (default `http://127.0.0.1:8085/api`)
+- `VIDEOS_DIR` (default `$HOME/VIDEOSVIPERIO`) y `AUDIOS_DIR` (default `$HOME/audiosVideos`)
+- `STUDIO_DIR` (raíz del repositorio `Walter-RomeroStudio`) y `WORK_DIR` (default `.work/`, ignorado en Git)
+
+### 11 Skills de Antigravity Incluidas (`.agents/skills/` y `skills/`)
+1. `departamento-video-viper` — Orquesta Marketing/Growth + Auditor Técnico (Graphify First) + Mesa Editorial + Producción.
+2. `grabar-viper-io` — Runbook de grabación Linux (`Xvfb` + VAAPI/x264) y OBS Windows + `scripts/grabar_pantalla.sh`.
+3. `viper-entorno-local` — Levanta/diagnostica Docker (Postgres `:5433`, Redis `:6379`, MinIO `:9000/:9001`), Prisma, Node y Vite + `scripts/check_viper.sh`.
+4. `editar-video` — Pipeline de edición FFmpeg Pro, audio Broadcast Pro, ASS Veritasium/Fireship y miniaturas reales.
+5. `viper-experience-driven-dev` — Metodología Experience-Driven Development (EDD) + mapa de ramas remotas.
+6. `viper-shaders-atmosphere` — 11 efectos post-proceso, 4 Art Shaders, 42 presets ShaderBrew y Death Studio.
+7. `viper-cameras-motion-ui` — Camera Studio, miras 1x–16x, Viper Motion Studio (22 tools WebMCP) y 22 Emotes.
+8. `viper-actors-stats-mechanics` — Actores/Lugares/Rutinas (WalterCPN), 18 tablas Analytics, MatchTracker, armas, motos, Tron y Lakitu.
+9. `viper-map-builder` — Construcción de mapas 3D profesionales con prefabs, carreteras, rotondas e intersecciones.
+10. `viper-gamedev-craft` — Principios de diseño de juego y pulido de mecánicas 3D.
+11. `viper-creator-store` — Integración con tienda/catálogo de creadores de Viper.io.

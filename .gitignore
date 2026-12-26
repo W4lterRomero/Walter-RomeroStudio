@@ -2,10 +2,13 @@
 grabaciones/
 MaterialesParaVideosDeFondo/
 videos_finales/
+tiktoks/
+edicion/
 memes/*
 !memes/catalogo.json
 
 # Binarios, dependencias y cachés
+node_modules/
 remotion/node_modules/
 remotion/.remotion/
 remotion/out/
@@ -24,15 +27,19 @@ scripts/tools/
 *.webm
 *.mp4
 
-# Excepto pequeños assets de branding / audio de referencia si se requieren
+# Excepto pequeños assets de branding / audio de referencia del estudio
 !brand/*.mp3
 !brand/*.rnnn
 !brand/*.jpg
 !brand/*.png
 
-# Secretos y sesiones privadas
+# Secretos, sesiones privadas y trabajo temporal del sandbox
 .env
 .env.*
+!.env.example
+.work/
+studio_auth.json
+studio_maps.json
 *.session.json
 .session.json
 session.private.json
@@ -43,6 +50,7 @@ session.private.json
 
 # Temporales y salidas generadas
 graphify-out/
+qc_*/
 *.log
 .DS_Store
 Thumbs.db
