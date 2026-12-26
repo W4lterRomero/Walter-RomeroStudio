@@ -1,0 +1,543 @@
+{
+  "video": "10_Armas_Que_No_Deberian_Existir",
+  "title_ref": "Una pistola base… pero con 100 rebotes y física rota",
+  "target_duration_range_s": [
+    280,
+    340
+  ],
+  "total_duration_s": 298.0,
+  "total_shots": 29,
+  "avg_shot_dur_s": 10.28,
+  "cards_used": 6,
+  "emotes_used": [
+    "03_No_puede_ser.webm",
+    "05_Reirse.webm",
+    "06_Actitud_pro.webm"
+  ],
+  "clips_avoided_glitches": [
+    "c4 (9.41.09) t=6–9s (recorte feo pared gris en mira) y t=85–88s (glitch de textura cielo en mira)",
+    "c1 (3.30.27) t=0–40s (siluetas picudas oscuras), t=58–78s y t=98–108s (menús UI abiertos)",
+    "c2 (3.33.33) t=18–48s, t=84–96s, t=132–145s (menús UI abiertos)",
+    "c3 (6.41.57) t=30–78s, t=130–175s, t=205–275s (menús UI abiertos)",
+    "moto_jump (11.47.26) t=28–33s (partícula blanca cuadrada quemada) y t=99–105s (clipping agua)",
+    "12.19.59 t=62–72s (UI) y t=88–97s (pestaña GitHub pequeña)",
+    "moto_race (10.45.40) t=14–21s (pared gris plana) y t=132–143s (cámara metida en cabeza)",
+    "12.03.52 t=28–36s, t=48–54s, t=65–74s (UI abierta) y t=39–43s / t=94–100s (primer plano cabeza)"
+  ],
+  "new_recordings_recommended_obs": [
+    {
+      "priority": 1,
+      "name": "Pistola con maxBounces = 100 en cuarto cerrado",
+      "duration_obs_min": 1.5,
+      "replaces": "Shot 2 (v_121959 respaldo) y Shot 11 (v_12635 respaldo)",
+      "why": "Ningún .mov actual muestra balas rebotando entre paredes reales ni el slider maxBounces=100."
+    },
+    {
+      "priority": 2,
+      "name": "Escopeta rocket-jump real (playerImpulseUp=15, Back=5) + BlastControls (500 dmg)",
+      "duration_obs_min": 1.5,
+      "replaces": "Shot 12 (moto_jump) y Shot 13 (v_121959 flotando)",
+      "why": "El vuelo en 12.19.59 es salto/aberración cromática, no un verdadero impulso de escopeta ni radio de explosión."
+    },
+    {
+      "priority": 3,
+      "name": "MuzzleEditor (X/Y/Z step 0.001) + selector 8 VFX en vivo (Chrome visible)",
+      "duration_obs_min": 2.0,
+      "replaces": "Parte de card_muzzle y card_8_vfx (dejándolas como insert breve)",
+      "why": "Ver los ejes moverse en tiempo real y cambiar de solar a comet/plasma con la barra de Chrome multiplica la prueba social."
+    }
+  ],
+  "sources_probed": {
+    "c1": {
+      "width": 3024,
+      "height": 1964,
+      "fps": "120/1",
+      "duration_s": 129.65,
+      "path": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 3.30.27ÔÇ»p.┬ám..mov"
+    },
+    "c2": {
+      "width": 3024,
+      "height": 1964,
+      "fps": "120/1",
+      "duration_s": 195.777,
+      "path": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 3.33.33ÔÇ»p.┬ám..mov"
+    },
+    "c3": {
+      "width": 3024,
+      "height": 1964,
+      "fps": "120/1",
+      "duration_s": 305.132,
+      "path": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 6.41.57ÔÇ»p.┬ám..mov"
+    },
+    "c4": {
+      "width": 3024,
+      "height": 1964,
+      "fps": "120/1",
+      "duration_s": 129.463,
+      "path": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 9.41.09ÔÇ»p.┬ám..mov"
+    },
+    "v_12635": {
+      "width": 3024,
+      "height": 1964,
+      "fps": "120/1",
+      "duration_s": 157.122,
+      "path": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\MaterialesParaVideosDeFondo\\VIPER VIDEO\\VIPER VIDEO\\Grabacio╠ün de pantalla 2026-12-15 a las 1.26.35ÔÇ»p.┬ám..mov"
+    },
+    "moto_jump": {
+      "width": 3024,
+      "height": 1964,
+      "fps": "120/1",
+      "duration_s": 146.452,
+      "path": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\MaterialesParaVideosDeFondo\\VIPER VIDEO\\VIPER VIDEO\\Grabacio╠ün de pantalla 2026-12-15 a las 11.47.26ÔÇ»a.┬ám..mov"
+    },
+    "v_120352": {
+      "width": 3024,
+      "height": 1964,
+      "fps": "120/1",
+      "duration_s": 113.875,
+      "path": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\MaterialesParaVideosDeFondo\\VIPER VIDEO\\VIPER VIDEO\\Grabacio╠ün de pantalla 2026-12-15 a las 12.03.52ÔÇ»p.┬ám..mov"
+    },
+    "v_121959": {
+      "width": 3024,
+      "height": 1964,
+      "fps": "120/1",
+      "duration_s": 96.99,
+      "path": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\MaterialesParaVideosDeFondo\\VIPER VIDEO\\VIPER VIDEO\\Grabacio╠ün de pantalla 2026-12-15 a las 12.19.59ÔÇ»p.┬ám..mov"
+    },
+    "moto_race": {
+      "width": 3024,
+      "height": 1964,
+      "fps": "120/1",
+      "duration_s": 143.733,
+      "path": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\MaterialesParaVideosDeFondo\\VIPER VIDEO\\VIPER VIDEO\\carretera 2.0\\GrabacioÌn de pantalla 2026-12-18 a las 10.45.40â€¯p.Â m..mov"
+    },
+    "card_5_armas": {
+      "width": 1920,
+      "height": 1080,
+      "type": "png",
+      "path": "C:\\Users\\Usuario\\.gemini\\antigravity\\brain\\42d9ea8c-14d7-4978-81f2-0a0b5300a719\\scratch\\v10_edit\\cards\\card_5_armas.png"
+    },
+    "card_muzzle": {
+      "width": 1920,
+      "height": 1080,
+      "type": "png",
+      "path": "C:\\Users\\Usuario\\.gemini\\antigravity\\brain\\42d9ea8c-14d7-4978-81f2-0a0b5300a719\\scratch\\v10_edit\\cards\\card_muzzle.png"
+    },
+    "card_blast_rocket": {
+      "width": 1920,
+      "height": 1080,
+      "type": "png",
+      "path": "C:\\Users\\Usuario\\.gemini\\antigravity\\brain\\42d9ea8c-14d7-4978-81f2-0a0b5300a719\\scratch\\v10_edit\\cards\\card_blast_rocket.png"
+    },
+    "card_8_vfx": {
+      "width": 1920,
+      "height": 1080,
+      "type": "png",
+      "path": "C:\\Users\\Usuario\\.gemini\\antigravity\\brain\\42d9ea8c-14d7-4978-81f2-0a0b5300a719\\scratch\\v10_edit\\cards\\card_8_vfx.png"
+    },
+    "card_torreta_size": {
+      "width": 1920,
+      "height": 1080,
+      "type": "png",
+      "path": "C:\\Users\\Usuario\\.gemini\\antigravity\\brain\\42d9ea8c-14d7-4978-81f2-0a0b5300a719\\scratch\\v10_edit\\cards\\card_torreta_size.png"
+    },
+    "card_combat_tracker": {
+      "width": 1920,
+      "height": 1080,
+      "type": "png",
+      "path": "C:\\Users\\Usuario\\.gemini\\antigravity\\brain\\42d9ea8c-14d7-4978-81f2-0a0b5300a719\\scratch\\v10_edit\\cards\\card_combat_tracker.png"
+    },
+    "em_no_puede": {
+      "width": 1080,
+      "height": 1080,
+      "fps": "30/1",
+      "duration_s": 2.433,
+      "path": "C:\\Users\\Usuario\\Desktop\\YT-VIPER-IO\\08_Recursos_Emotes_y_Poses\\01_Clips_Transparentes_WebM\\03_No_puede_ser.webm"
+    },
+    "em_reirse": {
+      "width": 1080,
+      "height": 1080,
+      "fps": "30/1",
+      "duration_s": 1.633,
+      "path": "C:\\Users\\Usuario\\Desktop\\YT-VIPER-IO\\08_Recursos_Emotes_y_Poses\\01_Clips_Transparentes_WebM\\05_Reirse.webm"
+    },
+    "em_pro": {
+      "width": 1080,
+      "height": 1080,
+      "fps": "30/1",
+      "duration_s": 2.633,
+      "path": "C:\\Users\\Usuario\\Desktop\\YT-VIPER-IO\\08_Recursos_Emotes_y_Poses\\01_Clips_Transparentes_WebM\\06_Actitud_pro.webm"
+    }
+  },
+  "shots": [
+    {
+      "id": 1,
+      "alias": "c4",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 9.41.09ÔÇ»p.┬ám..mov",
+      "ss": 47.5,
+      "dur": 10.0,
+      "out_start": 0.0,
+      "out_end": 10.0,
+      "beat": "Gancho [0:00–0:20]: pistola base disparando en Chrome",
+      "visual_note": "3ra persona pistola disparando ráfaga con destello de boca (muzzle flash) y hitmarkers -6 en diana"
+    },
+    {
+      "id": 2,
+      "alias": "v_121959",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\MaterialesParaVideosDeFondo\\VIPER VIDEO\\VIPER VIDEO\\Grabacio╠ün de pantalla 2026-12-15 a las 12.19.59ÔÇ»p.┬ám..mov",
+      "ss": 24.5,
+      "dur": 8.0,
+      "out_start": 10.0,
+      "out_end": 18.0,
+      "beat": "Gancho [0:00–0:20]: \"me mande volando hacia el techo\"",
+      "visual_note": "Avatar suspendido/volando en el aire con haz de luz y aberración cromática (respaldo visual del gancho)"
+    },
+    {
+      "id": 3,
+      "alias": "c4",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 9.41.09ÔÇ»p.┬ám..mov",
+      "ss": 22.0,
+      "dur": 10.5,
+      "out_start": 18.0,
+      "out_end": 28.5,
+      "beat": "El problema de V09 [0:20–0:55]: mira x16 con Rayos X",
+      "visual_note": "Mira francotirador x16 con filtro Rayos X B/N fijada en diana verde brillante y pirámide roja"
+    },
+    {
+      "id": 4,
+      "alias": "c4",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 9.41.09ÔÇ»p.┬ám..mov",
+      "ss": 33.0,
+      "dur": 9.5,
+      "out_start": 28.5,
+      "out_end": 38.0,
+      "beat": "El problema de V09 [0:20–0:55]: \"cuando el disparo solo es una línea\"",
+      "visual_note": "Mira x4 Rayos X impactando -6 plano sobre diana sin efectos de partículas"
+    },
+    {
+      "id": 5,
+      "alias": "c4",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 9.41.09ÔÇ»p.┬ám..mov",
+      "ss": 12.0,
+      "dur": 5.0,
+      "out_start": 38.0,
+      "out_end": 43.0,
+      "beat": "El problema de V09 [0:20–0:55]: transición a las 5 armas",
+      "visual_note": "1ra persona rifle de francotirador verde sobre pista curva vibrante"
+    },
+    {
+      "id": 6,
+      "alias": "card_5_armas",
+      "type": "card_1080p",
+      "file": "C:\\Users\\Usuario\\.gemini\\antigravity\\brain\\42d9ea8c-14d7-4978-81f2-0a0b5300a719\\scratch\\v10_edit\\cards\\card_5_armas.png",
+      "ss": 0.0,
+      "dur": 13.0,
+      "out_start": 43.0,
+      "out_end": 56.0,
+      "beat": "El problema de V09 [0:20–0:55]: 5 armas base",
+      "visual_note": "Tarjeta real WeaponSettings.ts: Pistola, P90, Rifle, Escopeta (70 dmg) y Francotirador (150 m/s)"
+    },
+    {
+      "id": 7,
+      "alias": "c4",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 9.41.09ÔÇ»p.┬ám..mov",
+      "ss": 89.5,
+      "dur": 5.5,
+      "out_start": 56.0,
+      "out_end": 61.5,
+      "beat": "Boca del cañón y resorte [0:55–1:40]: \"en vivo se nota al segundo\"",
+      "visual_note": "3ra persona francotirador verde apuntando y disparando hacia el loop gigante"
+    },
+    {
+      "id": 8,
+      "alias": "card_muzzle",
+      "type": "card_1080p",
+      "file": "C:\\Users\\Usuario\\.gemini\\antigravity\\brain\\42d9ea8c-14d7-4978-81f2-0a0b5300a719\\scratch\\v10_edit\\cards\\card_muzzle.png",
+      "ss": 0.0,
+      "dur": 14.5,
+      "out_start": 61.5,
+      "out_end": 76.0,
+      "beat": "Boca del cañón y resorte [0:55–1:40]: MuzzleEditor X/Y/Z 0.001 + resorte Z",
+      "visual_note": "Tarjeta real Muzzle.ts / MuzzleEditor.ts: step 0.001, SPRING_STIFFNESS 0.10, DAMPING 0.85"
+    },
+    {
+      "id": 9,
+      "alias": "v_120352",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\MaterialesParaVideosDeFondo\\VIPER VIDEO\\VIPER VIDEO\\Grabacio╠ün de pantalla 2026-12-15 a las 12.03.52ÔÇ»p.┬ám..mov",
+      "ss": 56.5,
+      "dur": 9.5,
+      "out_start": 76.0,
+      "out_end": 85.5,
+      "beat": "Boca del cañón y resorte [0:55–1:40]: \"bala que muere al tocar pared\"",
+      "visual_note": "Vista sandbox abierta con cubos de colores, escaleras y rampa arcoíris (sin UI abierta)"
+    },
+    {
+      "id": 10,
+      "alias": "card_blast_rocket",
+      "type": "card_1080p",
+      "file": "C:\\Users\\Usuario\\.gemini\\antigravity\\brain\\42d9ea8c-14d7-4978-81f2-0a0b5300a719\\scratch\\v10_edit\\cards\\card_blast_rocket.png",
+      "ss": 0.0,
+      "dur": 15.0,
+      "out_start": 85.5,
+      "out_end": 100.5,
+      "beat": "SHORT #1 [1:40–2:35]: Rebotes 0–100, área 100 m / 500 HP, rocket-jump +15 UP",
+      "visual_note": "Tarjeta real shotBlast.ts / GunItem.ts con los 3 parámetros desbloqueados y límites del servidor"
+    },
+    {
+      "id": 11,
+      "alias": "v_12635",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\MaterialesParaVideosDeFondo\\VIPER VIDEO\\VIPER VIDEO\\Grabacio╠ün de pantalla 2026-12-15 a las 1.26.35ÔÇ»p.┬ám..mov",
+      "ss": 77.0,
+      "dur": 10.5,
+      "out_start": 100.5,
+      "out_end": 111.0,
+      "beat": "SHORT #1 [1:40–2:35]: física y velocidad extrema (respaldo energético)",
+      "visual_note": "Moto a alta velocidad con estela de chispas frente a montañas rojas (estética vibrante)"
+    },
+    {
+      "id": 12,
+      "alias": "moto_jump",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\MaterialesParaVideosDeFondo\\VIPER VIDEO\\VIPER VIDEO\\Grabacio╠ün de pantalla 2026-12-15 a las 11.47.26ÔÇ»a.┬ám..mov",
+      "ss": 64.5,
+      "dur": 11.0,
+      "out_start": 111.0,
+      "out_end": 122.0,
+      "beat": "SHORT #1 [1:40–2:35]: combustión y potencia en curva",
+      "visual_note": "Moto tomando curva de carretera elevada con chorro de fuego brillante (evita glitch blanco en t=30s)"
+    },
+    {
+      "id": 13,
+      "alias": "v_121959",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\MaterialesParaVideosDeFondo\\VIPER VIDEO\\VIPER VIDEO\\Grabacio╠ün de pantalla 2026-12-15 a las 12.19.59ÔÇ»p.┬ám..mov",
+      "ss": 33.0,
+      "dur": 8.5,
+      "out_start": 122.0,
+      "out_end": 130.5,
+      "beat": "SHORT #1 [1:40–2:35]: \"te convierte en un cohete improvisado\"",
+      "visual_note": "Avatar volando horizontal en el aire sobre el mapa (respaldo visual; ver nota de grabación extra)"
+    },
+    {
+      "id": 14,
+      "alias": "card_8_vfx",
+      "type": "card_1080p",
+      "file": "C:\\Users\\Usuario\\.gemini\\antigravity\\brain\\42d9ea8c-14d7-4978-81f2-0a0b5300a719\\scratch\\v10_edit\\cards\\card_8_vfx.png",
+      "ss": 0.0,
+      "dur": 15.5,
+      "out_start": 130.5,
+      "out_end": 146.0,
+      "beat": "SHORT #2 [2:35–3:25]: 8 perfiles VFX declarativos (MIT)",
+      "visual_note": "Tarjeta real ShotVfx.ts con sprites quarks, burst, plasma, solar, arcane, comet, pulse y none"
+    },
+    {
+      "id": 15,
+      "alias": "c3",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 6.41.57ÔÇ»p.┬ám..mov",
+      "ss": 288.0,
+      "dur": 10.0,
+      "out_start": 146.0,
+      "out_end": 156.0,
+      "beat": "SHORT #2 [2:35–3:25]: legibilidad de color para no perder el tiro",
+      "visual_note": "Plano cenital Rayos X con pilares neón cian, verde, magenta y rojo (alto contraste)"
+    },
+    {
+      "id": 16,
+      "alias": "c3",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 6.41.57ÔÇ»p.┬ám..mov",
+      "ss": 10.5,
+      "dur": 9.5,
+      "out_start": 156.0,
+      "out_end": 165.5,
+      "beat": "SHORT #2 [2:35–3:25]: siluetas y contraste sobre fondo oscuro",
+      "visual_note": "Modo Rayos X B/N en túnel destacando pilar cian brillante y cono rojo detrás de obstáculos"
+    },
+    {
+      "id": 17,
+      "alias": "c4",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 9.41.09ÔÇ»p.┬ám..mov",
+      "ss": 60.0,
+      "dur": 12.0,
+      "out_start": 165.5,
+      "out_end": 177.5,
+      "beat": "SHORT #2 [2:35–3:25]: mira x16 con respiración y balanceo",
+      "visual_note": "Mira francotirador x16 apuntando a enemigo sobre el loop (corta antes del glitch de textura en t=87s)"
+    },
+    {
+      "id": 18,
+      "alias": "c4",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 9.41.09ÔÇ»p.┬ám..mov",
+      "ss": 97.0,
+      "dur": 9.0,
+      "out_start": 177.5,
+      "out_end": 186.5,
+      "beat": "SHORT #2 [2:35–3:25]: cambio rápido a primera persona / Rayos X",
+      "visual_note": "Mira x16 Rayos X fijada en enemigo rojo brillante y transición a 3ra persona B/N"
+    },
+    {
+      "id": 19,
+      "alias": "moto_race",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\MaterialesParaVideosDeFondo\\VIPER VIDEO\\VIPER VIDEO\\carretera 2.0\\GrabacioÌn de pantalla 2026-12-18 a las 10.45.40â€¯p.Â m..mov",
+      "ss": 74.0,
+      "dur": 11.0,
+      "out_start": 186.5,
+      "out_end": 197.5,
+      "beat": "SHORT #2 [2:35–3:25]: \"sin esperar una compilación eterna\" en Chrome",
+      "visual_note": "Carrera carretera 2.0 fluida a 162 km/h con HUD de minimapa, posiciones y velocímetro"
+    },
+    {
+      "id": 20,
+      "alias": "c1",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 3.30.27ÔÇ»p.┬ám..mov",
+      "ss": 47.0,
+      "dur": 9.0,
+      "out_start": 197.5,
+      "out_end": 206.5,
+      "beat": "SHORT #3 [3:25–4:20]: pausa narrativa — \"toca contar lo que falta\"",
+      "visual_note": "Plano nocturno shader Van Gogh con fogata encendida (cambio de tono hacia la parte honesta)"
+    },
+    {
+      "id": 21,
+      "alias": "c3",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 6.41.57ÔÇ»p.┬ám..mov",
+      "ss": 110.0,
+      "dur": 8.5,
+      "out_start": 206.5,
+      "out_end": 215.0,
+      "beat": "SHORT #3 [3:25–4:20]: \"no hay melee ni granadas nativas\"",
+      "visual_note": "Escena limpia carretera + muro de ladrillo + cono rojo con avatar quieto (sin UI abierta)"
+    },
+    {
+      "id": 22,
+      "alias": "moto_race",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\MaterialesParaVideosDeFondo\\VIPER VIDEO\\VIPER VIDEO\\carretera 2.0\\GrabacioÌn de pantalla 2026-12-18 a las 10.45.40â€¯p.Â m..mov",
+      "ss": 38.5,
+      "dur": 8.0,
+      "out_start": 215.0,
+      "out_end": 223.0,
+      "beat": "SHORT #3 [3:25–4:20]: guiño previo a peso de assets (Lakitu)",
+      "visual_note": "Lakitu en nube pescando al avatar en pista (puente directo hacia comparativa de peso lakitu.glb)"
+    },
+    {
+      "id": 23,
+      "alias": "card_torreta_size",
+      "type": "card_1080p",
+      "file": "C:\\Users\\Usuario\\.gemini\\antigravity\\brain\\42d9ea8c-14d7-4978-81f2-0a0b5300a719\\scratch\\v10_edit\\cards\\card_torreta_size.png",
+      "ss": 0.0,
+      "dur": 12.5,
+      "out_start": 223.0,
+      "out_end": 235.5,
+      "beat": "SHORT #3 [3:25–4:20]: \"torreta.glb pesa 33.31 MB\"",
+      "visual_note": "Comparativa real en bytes: torreta.glb 33.31 MB vs lakitu.glb 115.8 KB vs Motorbike.glb 78.5 KB"
+    },
+    {
+      "id": 24,
+      "alias": "card_combat_tracker",
+      "type": "card_1080p",
+      "file": "C:\\Users\\Usuario\\.gemini\\antigravity\\brain\\42d9ea8c-14d7-4978-81f2-0a0b5300a719\\scratch\\v10_edit\\cards\\card_combat_tracker.png",
+      "ss": 0.0,
+      "dur": 15.0,
+      "out_start": 235.5,
+      "out_end": 250.5,
+      "beat": "SHORT #3 [3:25–4:20]: seguridad \"minimal secure\"",
+      "visual_note": "Código verbatim server/game/CombatTracker.ts líneas 11–20 con highlight en víctima local"
+    },
+    {
+      "id": 25,
+      "alias": "c4",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 9.41.09ÔÇ»p.┬ám..mov",
+      "ss": 107.0,
+      "dur": 8.0,
+      "out_start": 250.5,
+      "out_end": 258.5,
+      "beat": "SHORT #3 [3:25–4:20]: remate cómico \"minimal secure\"",
+      "visual_note": "Mira x4 Rayos X con impacto -6 y pirámide roja; remate visual con emote transparente",
+      "emote_overlay": {
+        "alias": "em_no_puede",
+        "path": "C:\\Users\\Usuario\\Desktop\\YT-VIPER-IO\\08_Recursos_Emotes_y_Poses\\01_Clips_Transparentes_WebM\\03_No_puede_ser.webm",
+        "at_shot_offset_s": 0.8,
+        "dur_s": 2.433,
+        "pos": "bottom_right"
+      }
+    },
+    {
+      "id": 26,
+      "alias": "v_12635",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\MaterialesParaVideosDeFondo\\VIPER VIDEO\\VIPER VIDEO\\Grabacio╠ün de pantalla 2026-12-15 a las 1.26.35ÔÇ»p.┬ám..mov",
+      "ss": 116.0,
+      "dur": 9.5,
+      "out_start": 258.5,
+      "out_end": 268.0,
+      "beat": "SHORT #3 [3:25–4:20]: \"un amigo tramposo decide que hoy no se muere\"",
+      "visual_note": "Stunt nocturno con estela de fuego y +242 PTS; emote de risa en el remate",
+      "emote_overlay": {
+        "alias": "em_reirse",
+        "path": "C:\\Users\\Usuario\\Desktop\\YT-VIPER-IO\\08_Recursos_Emotes_y_Poses\\01_Clips_Transparentes_WebM\\05_Reirse.webm",
+        "at_shot_offset_s": 1.0,
+        "dur_s": 1.633,
+        "pos": "bottom_right"
+      }
+    },
+    {
+      "id": 27,
+      "alias": "c2",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 3.33.33ÔÇ»p.┬ám..mov",
+      "ss": 180.0,
+      "dur": 9.5,
+      "out_start": 268.0,
+      "out_end": 277.5,
+      "beat": "Cierre [4:20–4:50]: perspectiva amplia — \"5 armas base y libertad\"",
+      "visual_note": "Plano aéreo de isla/agua con shader Van Gogh y fogata cálida"
+    },
+    {
+      "id": 28,
+      "alias": "moto_race",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\MaterialesParaVideosDeFondo\\VIPER VIDEO\\VIPER VIDEO\\carretera 2.0\\GrabacioÌn de pantalla 2026-12-18 a las 10.45.40â€¯p.Â m..mov",
+      "ss": 118.0,
+      "dur": 10.5,
+      "out_start": 277.5,
+      "out_end": 288.0,
+      "beat": "Cierre [4:20–4:50]: \"inventar partidas con amigos\"",
+      "visual_note": "Meta carretera 2.0 adelantando junto a otro jugador (miguel) a alta velocidad"
+    },
+    {
+      "id": 29,
+      "alias": "c4",
+      "type": "gameplay_3k",
+      "file": "C:\\Users\\Usuario\\Desktop\\Proyectos\\walter-romero-studio\\grabaciones\\shaders\\shaders\\Grabacio╠ün de pantalla 2026-12-21 a las 9.41.09ÔÇ»p.┬ám..mov",
+      "ss": 118.0,
+      "dur": 10.0,
+      "out_start": 288.0,
+      "out_end": 298.0,
+      "beat": "Cierre [4:20–4:50]: pregunta final (rocket-jump vs 100 rebotes)",
+      "visual_note": "Sprint con arma en pista hacia loop gigante → plano cenital de miras y cierre con emote pro",
+      "emote_overlay": {
+        "alias": "em_pro",
+        "path": "C:\\Users\\Usuario\\Desktop\\YT-VIPER-IO\\08_Recursos_Emotes_y_Poses\\01_Clips_Transparentes_WebM\\06_Actitud_pro.webm",
+        "at_shot_offset_s": 5.8,
+        "dur_s": 2.633,
+        "pos": "bottom_right"
+      }
+    }
+  ]
+}
