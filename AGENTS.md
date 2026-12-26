@@ -212,9 +212,13 @@ loudnorm=I=-15:TP=-1.2:LRA=9
 
 ---
 
-## 10. Estado Actual del Canal (22/12/2026)
+## 10. Estado Actual del Canal (26/12/2026 — `@Bry4NN` / Walter Romero)
 
-- **Métricas 28 días (24 nov – 21 dic 2026):** **114 vistas**, **2.6 K impresiones de miniaturas**, **2.1% CTR**, **1:18 duración promedio**.
+- **Métricas en vivo (26/12/2026, YouTube Studio):** **2 suscriptores** (`+1` en 28d), **478 vistas en las últimas 48 h**, **323 vistas / 3.7 h en 28d**, tráfico **51% Exploración / 27% Sugeridos**, **98% usuarios nuevos** (`0%` habituales), demografía principal indicativa **Hombre 25–34**.
+- **Hito clave V09 (`No metí más polígonos...`):** **`468` vistas en 1 día 14 h** (**#1 de 8**), **`10` likes**, **`4` comentarios**, **`3.0%` CTR en vivo**, **`1:11` AVD** (~22% retención) → valida el empaquetado split `ANTES vs DESPUÉS` y marca la prioridad #1: subir retención más allá del `1:11` con bucles abiertos, re-ganchos `PERO/ASÍ QUE` y personalidad/Avatar 3D estilo **Walter Romero + JasperDev RTX**.
+- **Playbooks activos de los 4 Formatos y Prompts:**
+  - `docs/ESTRATEGIA_4_FORMATOS_JASPERDEV_RTX.md` (Diagnóstico `@Bry4NN`, F1 Caos/Divertidos, F2 Fails + Arqueología Git, F3 Ciudades con Catastros + Shooters, F4 Reels/TikTok 12 Palabras, Mesa de 8 Pilotos y Auditoría Técnica `Graphify First`).
+  - `docs/PROMPTS_Y_KITS_DM_12_PALABRAS.md` (5 kits DM verificados de 12 palabras exactas para Viper.io + Three.js/Godot/Unity + 6 prompts operativos del estudio).
 
 | # | Carpeta en `C:\Users\Usuario\Desktop\YT-VIPER-IO\` | Tema / Estado |
 |---|---|---|

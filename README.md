@@ -79,10 +79,10 @@ Al abrir esta carpeta en **Antigravity** (o en agentes compatibles con `.agents/
 |---|---|
 | `AGENTS.md` | Reglas maestras bloqueadas del canal (identidad, Graphify First, audio Broadcast Pro, sandbox `Xvfb`, cero ventas/humo) |
 | `.agents/skills/` y `skills/` | Las 11 skills de IA + scripts (`grabar_pantalla.sh`, `check_viper.sh`) y referencias técnicas auditadas |
-| `scripts/linux/` | Suite portable multi-máquina: `setup_entorno_viper.sh`, `build_aaa_worlds.mjs`, `record_v10_sandbox.mjs`, `record_v11_sandbox.mjs`, `build_audio_pro.py`, `make_cards.py`, `render_video_linux.py` |
+| `scripts/linux/` | Suite portable multi-máquina: `setup_entorno_viper.sh`, `build_aaa_worlds.mjs`, `catastro_to_viper.py`, `arqueologia_git_sandbox.sh`, `record_v10_sandbox.mjs`, `record_v11_sandbox.mjs`, `build_audio_pro.py`, `make_cards.py`, `render_video_linux.py` |
 | `scripts/` | Scripts originales de Windows/FFmpeg (`build_v10_audio.py`, `make_v10_cards.py`, `render_v10_pro.py`, `transcribir.py`, etc.) |
 | `brand/` | Identidad y audio base: `bgm_energetico.mp3`, `rnnoise_voz.rnnn`, `intro_music.mp3`, logos |
-| `docs/` | Guías completas ([GUIA_OTRAS_COMPUTADORAS.md](./docs/GUIA_OTRAS_COMPUTADORAS.md), [GUIA_GRABACION_SANDBOX.md](./docs/GUIA_GRABACION_SANDBOX.md), [PAQUETES_PUBLICACION_V10_V11.md](./docs/PAQUETES_PUBLICACION_V10_V11.md)), plan de temporada 2, auditoría y guiones `05–19` |
+| `docs/` | Guías completas ([GUIA_OTRAS_COMPUTADORAS.md](./docs/GUIA_OTRAS_COMPUTADORAS.md), [GUIA_GRABACION_SANDBOX.md](./docs/GUIA_GRABACION_SANDBOX.md), [PAQUETES_PUBLICACION_V10_V11.md](./docs/PAQUETES_PUBLICACION_V10_V11.md), [ESTRATEGIA_4_FORMATOS_JASPERDEV_RTX.md](./docs/ESTRATEGIA_4_FORMATOS_JASPERDEV_RTX.md), [PROMPTS_Y_KITS_DM_12_PALABRAS.md](./docs/PROMPTS_Y_KITS_DM_12_PALABRAS.md)), plan de temporada 2, auditoría y guiones `05–19` |
 | `internal-tools/mcp-viper/` | Utilidades MCP locales para manipular mapas de Viper.io |
 | `remotion/` | Proyecto Remotion opcional para composiciones declarativas en React |
 | `.env.example` | Plantilla segura de rutas y configuración local (sin secretos) |
